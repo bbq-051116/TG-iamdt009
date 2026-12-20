@@ -1,3 +1,12 @@
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@hkat2.85s.me:443?insecure=1#香港
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@us4837.85s.me:443?insecure=1#美国 LAX Lite
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@hkat.85s.me:443?insecure=0#香港移动
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@jpat.85s.me:443?insecure=0#日本 01
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@jpat2.85s.me:443?insecure=0#日本 06
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@tw.85s.me:443?insecure=1#台湾
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@gs.85s.me:443?insecure=1#新加坡
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@de.85s.me:443?insecure=1#德国
+anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@mo.85s.me:443?insecure=1#澳门
 anytls://bf2a2884-d60e-4b50-a45e-90120755360a@dnsjp.85s.me:5045/?sni=dnsjp.85s.me&insecure=1#香港高速
 anytls://bf2a2884-d60e-4b50-a45e-90120755360a@dnsjp.85s.me:35853/?sni=dnsjp.85s.me&insecure=1#美国高速
 anytls://bf2a2884-d60e-4b50-a45e-90120755360a@hkat.85s.me:443/?sni=hkat.85s.me#香港移动
