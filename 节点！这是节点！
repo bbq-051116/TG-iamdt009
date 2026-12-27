@@ -1,1 +1,1028 @@
-http://45.192.199.164:12889/Ud4CZe1IMktQo?t=v2ray
+allow-lan: false
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  ipv6: true
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  nameserver-policy:
+    geosite:cn,private:
+      - https://doh.pub/dns-query
+      - https://dns.alidns.com/dns-query
+    geosite:geolocation-!cn:
+      - https://dns.cloudflare.com/dns-query
+      - https://dns.google/dns-query
+  proxy-server-nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  respect-rules: true
+geo-auto-update: true
+geo-update-interval: 24
+geodata-loader: standard
+geodata-mode: true
+geox-url:
+  asn: https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb
+  geoip: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat
+  geosite: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat
+  mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb
+log-level: info
+mode: rule
+port: 7890
+proxies:
+  - cipher: aes-128-gcm
+    name: 〖TG@iamdt002〗官网：VPN.Toys
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 1234
+    server: qq.com
+    type: ss
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCpwAgACDnk/VKAhDYAo1xd2dH4gGx1kMlHtouosEv7AMsSIPNJQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat2.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCpwAgACDnk/VKAhDYAo1xd2dH4gGx1kMlHtouosEv7AMsSIPNJQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗美国 LAX Lite
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: us4837.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港移动 01
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港移动 02
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港移动 03
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港移动 04
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗香港移动 05
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 01
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 02
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 03
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 04
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 05
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 06
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 07
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 08
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗日本 09
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗台湾
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: tw.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗新加坡
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: gs.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗德国
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: de.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt002〗澳门
+    password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+    port: 443
+    server: mo.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - cipher: aes-128-gcm
+    name: 〖TG@iamdt009〗官网：VPN.Toys
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 1234
+    server: qq.com
+    type: ss
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCpwAgACDnk/VKAhDYAo1xd2dH4gGx1kMlHtouosEv7AMsSIPNJQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat2.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCpwAgACDnk/VKAhDYAo1xd2dH4gGx1kMlHtouosEv7AMsSIPNJQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗美国 LAX Lite
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: us4837.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港移动 01
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港移动 02
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港移动 03
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港移动 04
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCoQAgACD96pBGDMAAM4z1omsknsqwFvZWq5RpFpua/RkfnuOSBQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗香港移动 05
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: hkat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 01
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 02
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 03
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 04
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 05
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 06
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 07
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 08
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBChgAgACDxmh8jHY+rEQxB2AFsaXaQNzr8iUoQWThrOtfbeyizMQAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗日本 09
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: jpat2.85s.me
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗台湾
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: tw.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗新加坡
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: gs.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗德国
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: de.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+  - ech-opts:
+      config: AEb+DQBCogAgACDhjhoq67zw/1K3V819qRokerr4iGkZySEUkwjmDH2jMAAIAAEAAQABAAMAD2VjaC5leGFtcGxlLmNvbQAA
+      enable: true
+    name: 〖TG@iamdt009〗澳门
+    password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+    port: 443
+    server: mo.85s.me
+    skip-cert-verify: true
+    type: anytls
+    udp: true
+proxy-groups:
+  - name: 🚀 节点选择
+    proxies:
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - interval: 300
+    lazy: false
+    name: ♻️ 自动选择
+    proxies:
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+  - name: 🤖 AI 服务
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 📹 油管视频
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🔍 谷歌服务
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🏠 私有网络
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🔒 国内服务
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+    type: select
+  - name: 📲 电报消息
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🐱 Github
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🌍 非中国
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+  - name: 🐟 漏网之鱼
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - REJECT
+      - ♻️ 自动选择
+      - 〖TG@iamdt002〗官网：VPN.Toys
+      - 〖TG@iamdt002〗香港
+      - 〖TG@iamdt002〗美国 LAX Lite
+      - 〖TG@iamdt002〗香港移动 01
+      - 〖TG@iamdt002〗香港移动 02
+      - 〖TG@iamdt002〗香港移动 03
+      - 〖TG@iamdt002〗香港移动 04
+      - 〖TG@iamdt002〗香港移动 05
+      - 〖TG@iamdt002〗日本 01
+      - 〖TG@iamdt002〗日本 02
+      - 〖TG@iamdt002〗日本 03
+      - 〖TG@iamdt002〗日本 04
+      - 〖TG@iamdt002〗日本 05
+      - 〖TG@iamdt002〗日本 06
+      - 〖TG@iamdt002〗日本 07
+      - 〖TG@iamdt002〗日本 08
+      - 〖TG@iamdt002〗日本 09
+      - 〖TG@iamdt002〗台湾
+      - 〖TG@iamdt002〗新加坡
+      - 〖TG@iamdt002〗德国
+      - 〖TG@iamdt002〗澳门
+      - 〖TG@iamdt009〗官网：VPN.Toys
+      - 〖TG@iamdt009〗香港
+      - 〖TG@iamdt009〗美国 LAX Lite
+      - 〖TG@iamdt009〗香港移动 01
+      - 〖TG@iamdt009〗香港移动 02
+      - 〖TG@iamdt009〗香港移动 03
+      - 〖TG@iamdt009〗香港移动 04
+      - 〖TG@iamdt009〗香港移动 05
+      - 〖TG@iamdt009〗日本 01
+      - 〖TG@iamdt009〗日本 02
+      - 〖TG@iamdt009〗日本 03
+      - 〖TG@iamdt009〗日本 04
+      - 〖TG@iamdt009〗日本 05
+      - 〖TG@iamdt009〗日本 06
+      - 〖TG@iamdt009〗日本 07
+      - 〖TG@iamdt009〗日本 08
+      - 〖TG@iamdt009〗日本 09
+      - 〖TG@iamdt009〗台湾
+      - 〖TG@iamdt009〗新加坡
+      - 〖TG@iamdt009〗德国
+      - 〖TG@iamdt009〗澳门
+    type: select
+rule-providers:
+  category-ai-!cn:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/category-ai-!cn.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs
+  cn:
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./ruleset/cn.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs
+  cn-domains:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/cn-domains.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs
+  geolocation-!cn:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/geolocation-!cn.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-!cn.mrs
+  geolocation-cn:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/geolocation-cn.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/geolocation-cn.mrs
+  github:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/github.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/github.mrs
+  gitlab:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/gitlab.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/gitlab.mrs
+  google:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/google.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/google.mrs
+  google-ip:
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./ruleset/google-ip.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs
+  openai:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/openai.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/openai.mrs
+  private:
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./ruleset/private.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs
+  telegram:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/telegram.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/telegram.mrs
+  telegram-ip:
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./ruleset/telegram-ip.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/telegram.mrs
+  youtube:
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/youtube.mrs
+    type: http
+    url: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/youtube.mrs
+rules:
+  - RULE-SET,category-ai-!cn,🤖 AI 服务
+  - RULE-SET,openai,🤖 AI 服务
+  - RULE-SET,youtube,📹 油管视频
+  - RULE-SET,google,🔍 谷歌服务
+  - RULE-SET,geolocation-cn,🔒 国内服务
+  - RULE-SET,cn-domains,🔒 国内服务
+  - RULE-SET,telegram,📲 电报消息
+  - RULE-SET,github,🐱 Github
+  - RULE-SET,gitlab,🐱 Github
+  - RULE-SET,geolocation-!cn,🌍 非中国
+  - RULE-SET,google-ip,🔍 谷歌服务,no-resolve
+  - RULE-SET,private,🏠 私有网络,no-resolve
+  - RULE-SET,cn,🔒 国内服务,no-resolve
+  - RULE-SET,telegram-ip,📲 电报消息,no-resolve
+  - MATCH,🐟 漏网之鱼
+socks-port: 7891
